@@ -1,0 +1,14 @@
+/* styles.css */
+body {
+  background-color: #e0e0ff;
+}
+
+h1 {
+  color: purple;
+  font-size: 36px;
+}
+
+p {
+  color: #333333;
+  font-size: 16px;
+}
